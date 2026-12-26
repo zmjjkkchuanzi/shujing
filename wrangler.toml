@@ -1,0 +1,6 @@
+name = "shujing"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+# Cloudflare Pages: static site in public/, API in functions/api.js -> route /api
+# No build command needed. Free plan: unlimited bandwidth, 500 builds/month,
+# Workers Functions 100k requests/day.
